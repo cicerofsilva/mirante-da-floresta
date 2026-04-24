@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: var(--font-main);
+color: white;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-width: 100%;
+    overflow-x: hidden;
+    /* Isso esconde qualquer pixel que tente escapar pela direita */
+    position: relative;
+}
+
+:root {
+    --font-main: "Poppins", sans-serif;
+    /* Cores */
+    --base-colors-gelo: #F8F9FA;
+    /* Desktop Sizes (Cálculo: px / 16) */
+    --h1-size: 4rem;
+    /* 64px */
+    --h2-size: 3rem;
+    /* 48px */
+    --h3-size: 2rem;
+    /* 32px */
+    --p-size: 1.125rem;
+    /* 18px */
+}
+
+h1 {
+    color: var(--base-colors-gelo, #F8F9FA);
+    font-family: Poppins;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    /* 70.4px */
+}
+
+h2 {
+    color: #FFF;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: var(--h2-size);
+    font-weight: 400;
+    line-height: 1.2;
+    /* 120% */
+    text-transform: none;
+    /* Garante que não herde uppercase indesejado */
+    margin-bottom: 1.5rem;
+    /* Margem de segurança padrão para títulos de seção */
+}
+
+.container {
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+
+    /* Gutter (respiro) para telas menores que 1180px */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.btn-primary {
+    display: flex;
+    padding: 16px 20px 16px 16px;
+    align-items: center;
+    gap: 8px;
+
+    border-radius: 16px;
+    background: linear-gradient(93deg, rgba(0, 122, 104, 0.31) 0%, #00473D 100%);
+}
+
+.title-container {
+    color: #FFF;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    /* 57.6px */
+}
+
+.main-header {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    /* Ele flutua sobre a Hero */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    /* Garante que o menu fique acima da imagem */
+    background: transparent;
+    /* Permite ver a foto da hero */
+}
+
+.navbar {
+    display: inline-flex;
+    margin-top: 24px;
+    height: 48px;
+    align-items: center;
+
+    border-radius: 22px;
+    background: rgba(246, 189, 109, 0.35);
+}
+
+.nav-links {
+    display: flex;
+    padding: 0 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    & li {
+        list-style: none;
+    }
+
+    & a {
+        text-decoration: none;
+        font-family: Cabin, sans-serif;
+        color: #FEFFFE;
+
+        text-align: center;
+        font-family: Cabin;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 120%;
+        /* 24px */
+    }
+
+}
+
+.hero {
+    width: 100vw;
+    /* Tente trocar 100% por 100vw apenas para teste */
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    display: flex;
+    flex-direction: column;
+    background-image: url(../img/fundo-placa.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+
+    & h1 {
+        color: var(--base-colors-gelo, #F8F9FA);
+        font-size: 80px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 80%;
+        width: 90%;
+        max-width: 60%;
+        /* 64px */
+    }
+
+    & p {
+        color: #F8F9FA;
+        font-family: "Darker Grotesque";
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 100%;
+        width: 90%;
+        max-width: 60%;
+        /* 28px */
+    }
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+
+    & a {
+        color: #F8F9FA;
+        text-align: center;
+        font-family: Poppins;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 100%;
+        text-decoration: none;
+        /* 20px */
+    }
+
+    & h1 {
+        color: var(--base-colors-gelo, #F8F9FA);
+        font-family: Poppins;
+        font-size: 64px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 110%;
+        margin-bottom: -16px;
+        /* 70.4px */
+    }
+
+    & p {
+        color: #F8F9FA;
+        font-family: Poppins;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 115%;
+        /* 23px */
+    }
+}
+
+.about {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* Centraliza o container interno */
+    padding: 60px 0;
+    /* Padding vertical (cima/baixo) proporcional */
+    background-image: url('../img/fundo-madeira.jpg');
+    background-size: cover;
+    /* Faz a foto cobrir tudo sem distorcer */
+    background-position: center;
+    background-attachment: fixed;
+    /* Opcional: efeito parallax */
+    background: #006B5A;
+}
+
+.about-container {
+    display: flex;
+    width: 100vh;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    flex-shrink: 0;
+}
+
+.about-image {
+    width: 360px;
+    height: 550px;
+    border-radius: 24px;
+    margin-right: 32px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: row;
+    width: 942px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.about-thumbnails {
+    display: flex;
+    width: 164px;
+    height: 250px;
+    aspect-ratio: 61/93;
+
+    & img {
+        width: 164px;
+        height: 250px;
+        aspect-ratio: 61/93;
+        border-radius: 24px;
+    }
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: 16px;
+
+    & a {
+        gap: -8px;
+    }
+}
